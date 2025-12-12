@@ -19,7 +19,7 @@ public class CampusConnect {
             conn = DriverManager.getConnection(URL, USER, PASS);
 
             while (true) {
-                System.out.println("\n===== CAMPUS CONNECT =====");
+                System.out.println("\n==== CAMPUS CONNECT ====");
                 System.out.println("1. User Section");
                 System.out.println("2. Admin Section");
                 System.out.println("3. Exit");
